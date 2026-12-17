@@ -1,1 +1,1 @@
-tomcat:latest
+nginx:1.31.6
