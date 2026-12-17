@@ -1,1 +1,1 @@
-nginx:1.31.11
+tomcat:latest
